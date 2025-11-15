@@ -1,16 +1,99 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Block vs Inline Elements</title>
+  <style>
+    .divblock {
+      border: 2px solid #ccc;
+      padding: 10px;
+      margin: 10px 0;
+      background-color: #f9f9f9;
+    }
+    .divblock::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+    [data-ns-test] {
+      margin: 5px;
+      padding: 5px;
+      border: 1px dashed #666;
+    }
+  </style>
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+  <!-- button -->
+  <div class="divblock">
+    <button data-ns-test="block-inline-button">Test1</button>
+    <button data-ns-test="block-inline-button">Test2</button>
+  </div>
+  <p>Test1 Test2 Answer: Inline</p>
+
+  <!-- div -->
+  <div class="divblock">
+    <div data-ns-test="block-inline-div">Test1</div>
+    <div data-ns-test="block-inline-div">Test2</div>
+  </div>
+  <p>Test1<br>Test2 Answer: Block</p>
+
+  <!-- span -->
+  <div class="divblock">
+    <span data-ns-test="block-inline-span">Test1</span>
+    <span data-ns-test="block-inline-span">Test2</span>
+  </div>
+  <p>Test1 Test2 Answer: Inline</p>
+
+  <!-- p -->
+  <div class="divblock">
+    <p data-ns-test="block-inline-p">Test1</p>
+    <p data-ns-test="block-inline-p">Test2</p>
+  </div>
+  <p>Test1<br>Test2 Answer: Block</p>
+
+  <!-- input -->
+  <div class="divblock">
+    <input data-ns-test="block-inline-input" value="Test1">
+    <input data-ns-test="block-inline-input" value="Test2">
+  </div>
+  <p>Test1 Test2 Answer: Inline</p>
+
+  <!-- cite -->
+  <div class="divblock">
+    <cite data-ns-test="block-inline-cite">Test1</cite>
+    <cite data-ns-test="block-inline-cite">Test2</cite>
+  </div>
+  <p>Test1 Test2 Answer: Inline</p>
+
+  <!-- code -->
+  <div class="divblock">
+    <code data-ns-test="block-inline-code">Test1</code>
+    <code data-ns-test="block-inline-code">Test2</code>
+  </div>
+  <p>Test1 Test2 Answer: Inline</p>
+
+  <!-- h1 -->
+  <div class="divblock">
+    <h1 data-ns-test="block-inline-h1">Test1</h1>
+    <h1 data-ns-test="block-inline-h1">Test2</h1>
+  </div>
+  <p>Test1<br>Test2 Answer: Block</p>
+
+  <!-- sup -->
+  <div class="divblock">
+    <sup data-ns-test="block-inline-sup">Test1</sup>
+    <sup data-ns-test="block-inline-sup">Test2</sup>
+  </div>
+  <p>Test1 Test2 Answer: Inline</p>
+
+  <!-- sub -->
+  <div class="divblock">
+    <sub data-ns-test="block-inline-sub">Test1</sub>
+    <sub data-ns-test="block-inline-sub">Test2</sub>
+  </div>
+  <p>Test1 Test2 Answer: Inline</p>
 
 </body>
-
 </html>
